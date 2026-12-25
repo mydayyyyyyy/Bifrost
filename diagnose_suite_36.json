@@ -1,0 +1,657 @@
+[
+  {
+    "id": "BA01",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G13 M68",
+    "fen": "8/1p6/7k/3p2q1/p3bR2/P1P1Q1p1/8/4K3 w - - 0 68",
+    "best": [
+      "e1f1",
+      "f4e4"
+    ],
+    "top2": [
+      "e1f1",
+      "f4e4",
+      "e1e2"
+    ],
+    "avoid": [
+      "c3c4"
+    ],
+    "note": "Blockiert g3-g2; 68.c4? erlaubt ...g2 (-380cp)"
+  },
+  {
+    "id": "BA02",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G6 M23",
+    "fen": "2r5/p3kp1B/1pn3p1/2bRpb2/5B2/2P5/P4PPP/4R1K1 b - - 2 23",
+    "best": [
+      "f7f6",
+      "e7f6"
+    ],
+    "top2": [
+      "f7f6",
+      "e7f6",
+      "f5e6"
+    ],
+    "avoid": [
+      "e7f8"
+    ],
+    "note": "23...Kf8? (17v Ausreisser) wirft +250cp Vorteil weg"
+  },
+  {
+    "id": "BA03",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G6 M26",
+    "fen": "2r2k2/p4p1B/1p4p1/2bRR3/7P/2P5/P1b2PP1/6K1 b - h3 0 26",
+    "best": [
+      "f8g7"
+    ],
+    "top2": [
+      "f8g7",
+      "c2f5"
+    ],
+    "avoid": [
+      "c8c7"
+    ],
+    "note": "26...Kg7 faengt den Laeufer h7; 26...Tc7? (7v) erlaubt Td8+"
+  },
+  {
+    "id": "BA04",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G6 M38",
+    "fen": "4R1B1/p4pk1/1p6/4P3/8/P7/bb4PK/8 b - - 0 38",
+    "best": [
+      "b2a3"
+    ],
+    "top2": [
+      "b2a3",
+      "a7a5",
+      "b6b5"
+    ],
+    "avoid": [
+      "a2e6"
+    ],
+    "note": "38...Lxa3 gewinnt den Bauern; 38...Le6? (9v) verschenkt den Sieg"
+  },
+  {
+    "id": "BA05",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G1 M27",
+    "fen": "4r1k1/p3q1p1/4pnQ1/3r3B/3P1p2/2P4R/PP4PP/5RK1 b - - 1 27",
+    "best": [
+      "f6h5"
+    ],
+    "top2": [
+      "f6h5",
+      "e8f8"
+    ],
+    "avoid": [
+      "d5h5"
+    ],
+    "note": "27...Sxh5 nimmt mit Springer; 27...Txh5? verliert die Qualitaet"
+  },
+  {
+    "id": "BA06",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G2 M28",
+    "fen": "5rk1/pp4bp/2p3p1/4r3/3Nn3/3R1B2/P1P3P1/1nBK3R w - - 1 28",
+    "best": [
+      "c1e3",
+      "h1f1"
+    ],
+    "top2": [
+      "c1e3",
+      "h1f1",
+      "d3e3"
+    ],
+    "avoid": [
+      "f3e4"
+    ],
+    "note": "28.Lxe4? Txe4 laesst Sb1/Sf2+ zu (VL-Schlagzug-Falle)"
+  },
+  {
+    "id": "BA07",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G11 M33",
+    "fen": "2r3k1/2rnRpbp/6p1/p1P5/P4R2/B1P4P/q1B2QP1/6K1 b - - 0 33",
+    "best": [
+      "d7e5",
+      "c8f8"
+    ],
+    "top2": [
+      "d7e5",
+      "c8f8",
+      "a2d5"
+    ],
+    "avoid": [
+      "d7f6"
+    ],
+    "note": "33...Sf6? erlaubt 34.Txc7! mit Qualitaetsverlust"
+  },
+  {
+    "id": "BA08",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.0 G15 M49",
+    "fen": "8/1p2k3/6pp/2p1Pp2/R3bP1P/PB2P1K1/P4P2/4r3 w - - 0 49",
+    "best": [
+      "f2f3",
+      "a4c4"
+    ],
+    "top2": [
+      "f2f3",
+      "a4c4",
+      "a4a5"
+    ],
+    "avoid": [
+      "b3c4"
+    ],
+    "note": "49.Lc4? (14v) erlaubt ...Tg1+ nebst starkem Gegenangriff"
+  },
+  {
+    "id": "BA09",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G1 M25",
+    "fen": "r1r3k1/pQb2ppp/2p1pn2/q1PnB3/P2P1N2/5B1P/5PP1/RR4K1 w - - 5 25",
+    "best": [
+      "f4d3"
+    ],
+    "top2": [
+      "f4d3",
+      "f3d5",
+      "e5c7"
+    ],
+    "avoid": [
+      "f4d5"
+    ],
+    "note": "16er-Klippe: 25.Sd3! (+182cp, 13v) statt 25.Sxd5? (+44cp, 14v)"
+  },
+  {
+    "id": "BA10",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G10 M32",
+    "fen": "1r4k1/1r2b2p/3pNnp1/p1pPp3/P1Q1q3/1P1R3P/N4PP1/R5K1 b - - 1 32",
+    "best": [
+      "e4c4"
+    ],
+    "top2": [
+      "e4c4",
+      "b7b3"
+    ],
+    "avoid": [
+      "h7h6"
+    ],
+    "note": "16er-Klippe: 32...Dxc4! (+366cp) statt 32...h6? (3v vs 2v)"
+  },
+  {
+    "id": "BA11",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G16 M27",
+    "fen": "4nrk1/1p5r/p2P4/3Ppp2/5b1q/BP3Q1B/P4P1P/R4R1K b - - 0 27",
+    "best": [
+      "e8f6",
+      "e5e4"
+    ],
+    "top2": [
+      "e8f6",
+      "e5e4",
+      "f8f7"
+    ],
+    "avoid": [
+      "e8g7"
+    ],
+    "note": "16er-Klippe: 27...Sef6/e4 haelt Gewinnangriff; 27...Sg7? (4v) verliert Tempo"
+  },
+  {
+    "id": "BA12",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G16 M29",
+    "fen": "3r2k1/1p1P2nr/p7/3Ppp2/5b1q/BP3Q1B/P4P1P/2R2R1K b - - 2 29",
+    "best": [
+      "f4c1"
+    ],
+    "top2": [
+      "f4c1",
+      "d8d7"
+    ],
+    "avoid": [
+      "e5e4"
+    ],
+    "note": "29...Lxc1! gewinnt Material; 29...e4? (4v vs 2v) verschenkt den Vorteil"
+  },
+  {
+    "id": "BA13",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G15 M13",
+    "fen": "r2qk2r/pp3pb1/2npbn1p/3Np2p/4P1P1/4N3/PPP2PB1/R1BQK2R w KQkq - 0 13",
+    "best": [
+      "g4h5"
+    ],
+    "top2": [
+      "g4h5",
+      "d5f6",
+      "c2c3"
+    ],
+    "avoid": [
+      "e3f5"
+    ],
+    "note": "13.gxh5! gewinnt Bauern; 13.Sf5? Lxf5 gibt Vorteil ab"
+  },
+  {
+    "id": "BA14",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G15 M26",
+    "fen": "2r1kbr1/1p1q1p2/3p3p/4pn1p/4n3/Q1P1B3/PPN2P2/2KR1B1R w - - 0 26",
+    "best": [
+      "a3b4",
+      "h1h5"
+    ],
+    "top2": [
+      "a3b4",
+      "h1h5",
+      "f1d3"
+    ],
+    "avoid": [
+      "a3b3"
+    ],
+    "note": "26.Db4! (+122cp) statt passivem 26.Db3 (12v vs 7v Klippe)"
+  },
+  {
+    "id": "BA15",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G13 M20",
+    "fen": "r1k1N2r/2pn1Q1p/p2b2n1/6B1/1q1P4/8/1P3PPP/2R3KR w - - 6 20",
+    "best": [
+      "h2h4",
+      "e8d6"
+    ],
+    "top2": [
+      "h2h4",
+      "e8d6",
+      "g2g3"
+    ],
+    "avoid": [
+      "f7e6"
+    ],
+    "note": "20.h4! sichert Luftloch & Initiative; 20.De6? kippt die Partie"
+  },
+  {
+    "id": "BA16",
+    "cat": "BlunderAvoid",
+    "src": "v0.5.1 G5 M23",
+    "fen": "2rq2k1/1b3pb1/n2p2pp/pN1nr3/Npp1P2B/4Q2P/PPB2PP1/3RR1K1 w - - 0 23",
+    "best": [
+      "h4g3",
+      "e3d4"
+    ],
+    "top2": [
+      "h4g3",
+      "e3d4",
+      "h4d8"
+    ],
+    "avoid": [
+      "e3a7"
+    ],
+    "note": "23.Dxa7? Dh4! verliert sofort die Koordination (-273cp)"
+  },
+  {
+    "id": "WC01",
+    "cat": "WinConversion",
+    "src": "v0.5.0 G13 M46",
+    "fen": "6r1/1prq1ppk/3Np2p/2PpPPP1/pQ4P1/P1R3K1/1P5R/1b6 w - - 1 46",
+    "best": [
+      "g5h6",
+      "b4f4",
+      "f5e6"
+    ],
+    "top2": [
+      "g5h6",
+      "b4f4",
+      "f5e6",
+      "f5f6"
+    ],
+    "avoid": [
+      "c3c1"
+    ],
+    "note": "Gewinnangriff (+490cp): kein 180ms-Tiefe-1-Blindflug"
+  },
+  {
+    "id": "WC02",
+    "cat": "WinConversion",
+    "src": "v0.5.0 G13 M48",
+    "fen": "r7/1prq1ppk/3N3p/2PpPPP1/p4Q2/P1R3K1/1P5R/1b6 w - - 1 48",
+    "best": [
+      "g5h6",
+      "g5g6",
+      "f5f6"
+    ],
+    "top2": [
+      "g5h6",
+      "g5g6",
+      "f5f6",
+      "g3f2"
+    ],
+    "avoid": [
+      "c3c1"
+    ],
+    "note": "48.gxh6/g6 bricht durch; 48.Tc1?! verschleppt den Sieg"
+  },
+  {
+    "id": "WC03",
+    "cat": "WinConversion",
+    "src": "v0.5.0 G13 M58",
+    "fen": "8/1pr2N1k/1q2P1pP/3p4/p3bQ2/P1P5/5K1R/8 w - - 1 58",
+    "best": [
+      "f2g3",
+      "f2e1"
+    ],
+    "top2": [
+      "f2g3",
+      "f2e1",
+      "f2f1"
+    ],
+    "avoid": [
+      "f4e3"
+    ],
+    "note": "Im Schach: 58.Kg3! haelt Gewinnangriff; 58.De3+? Txf7 kippt alles"
+  },
+  {
+    "id": "WC04",
+    "cat": "WinConversion",
+    "src": "v0.5.1 G7 M20",
+    "fen": "2k4r/ppbrnp2/q1n1p2p/3pP1pP/1P1P1B2/P1R2N2/4NPP1/2RQ1K2 w - g6 0 20",
+    "best": [
+      "h5g6",
+      "f4e3"
+    ],
+    "top2": [
+      "h5g6",
+      "f4e3",
+      "b4b5"
+    ],
+    "avoid": [
+      "c1b1"
+    ],
+    "note": "20.hxg6 oeffnet den Koenigsfluegel entscheidend"
+  },
+  {
+    "id": "WC05",
+    "cat": "WinConversion",
+    "src": "v0.5.1 G7 M30",
+    "fen": "1k1b3r/qp1r1p2/p3p1n1/PPRpP3/3n4/1Q3NPp/3BNP2/1R4K1 w - - 0 30",
+    "best": [
+      "e2d4",
+      "f3d4"
+    ],
+    "top2": [
+      "e2d4",
+      "f3d4",
+      "b5b6"
+    ],
+    "avoid": [
+      "c5c8"
+    ],
+    "note": "Saubere Figurenverwertung ohne unnoetiges Qualitaetsopfer Tc8+"
+  },
+  {
+    "id": "WC06",
+    "cat": "WinConversion",
+    "src": "v0.5.1 G7 M35",
+    "fen": "1k2q2r/1p1r1p2/P2bp1n1/P2pP3/3N4/1Q3NPp/5P2/2R3K1 w - - 0 35",
+    "best": [
+      "e5d6",
+      "b3b6"
+    ],
+    "top2": [
+      "e5d6",
+      "b3b6",
+      "a6b7"
+    ],
+    "avoid": [
+      "d4c6"
+    ],
+    "note": "35.exd6 gewinnt glatt; 35.Sc6+? verschenkt alles"
+  },
+  {
+    "id": "WC07",
+    "cat": "WinConversion",
+    "src": "v0.5.1 G15 M31",
+    "fen": "4kb2/1p1q4/2rp2pp/1B2p2p/8/1QP1N3/PP3n2/2K4R w - - 0 31",
+    "best": [
+      "h1f1"
+    ],
+    "top2": [
+      "h1f1",
+      "h1g1"
+    ],
+    "avoid": [
+      "b5c6"
+    ],
+    "note": "31.Tf1! fesselt und gewinnt sofort"
+  },
+  {
+    "id": "WC08",
+    "cat": "WinConversion",
+    "src": "v0.5.1 G15 M35",
+    "fen": "3k1b2/1p3Q2/2rp2pp/4p2p/8/2Pq4/PP6/2KN1R2 w - - 2 35",
+    "best": [
+      "f7f8"
+    ],
+    "top2": [
+      "f7f8",
+      "f1f3"
+    ],
+    "avoid": [
+      "f7g8",
+      "f1f6"
+    ],
+    "note": "35.Dxf8+! einziger Gewinnweg (Dg8?? verliert)"
+  },
+  {
+    "id": "WC09",
+    "cat": "WinConversion",
+    "src": "v0.5.1 G15 M37",
+    "fen": "5Q2/1p3R2/1krp2pp/4p2p/8/2Pq4/PP6/2KN4 w - - 3 37",
+    "best": [
+      "f8b8",
+      "f8a8"
+    ],
+    "top2": [
+      "f8b8",
+      "f8a8",
+      "f7b7"
+    ],
+    "avoid": [
+      "f8e7"
+    ],
+    "note": "37.Db8! erzwingt schnelles Mattnetz"
+  },
+  {
+    "id": "WC10",
+    "cat": "WinConversion",
+    "src": "v0.5.1 G9 M32",
+    "fen": "r5rk/P4Qp1/3p1P1p/1ppPp3/8/2P1P2P/2q1K3/R5R1 w - - 1 32",
+    "best": [
+      "e2f3"
+    ],
+    "top2": [
+      "e2f3",
+      "e2f1"
+    ],
+    "avoid": [
+      "e2e1"
+    ],
+    "note": "32.Kf3! weicht dem Dauerschach auf f1/f2 aus"
+  },
+  {
+    "id": "SC01",
+    "cat": "Sacrifices",
+    "src": "v0.5.1 G15 M30",
+    "fen": "4kb2/1p1q1p2/2rp2rp/1B2p2p/8/1QP1N3/PP3n2/2K3RR w - - 4 30",
+    "best": [
+      "g1g6"
+    ],
+    "top2": [
+      "g1g6",
+      "e3d5"
+    ],
+    "avoid": [
+      "b5c6"
+    ],
+    "note": "30.Txg6! fxg6 31.Tf1 gewinnt entscheidend"
+  },
+  {
+    "id": "SC02",
+    "cat": "Sacrifices",
+    "src": "v0.5.1 G16 M26",
+    "fen": "4nrk1/1p1r4/p2p4/2PPpp2/5b1q/BP3Q1B/P4P1P/R4R1K b - - 0 26",
+    "best": [
+      "d7h7"
+    ],
+    "top2": [
+      "d7h7",
+      "e5e4"
+    ],
+    "avoid": [
+      "d6c5"
+    ],
+    "note": "26...Th7! opfert den Bauern d6 fuer direkten Koenigsangriff"
+  },
+  {
+    "id": "SC03",
+    "cat": "Sacrifices",
+    "src": "v0.5.1 G11 M18",
+    "fen": "r1q2rk1/p2bppb1/1pn3pn/6N1/1p2NB2/6Pp/P2QPP1P/2R2RKB w - - 0 18",
+    "best": [
+      "g5e6"
+    ],
+    "top2": [
+      "g5e6",
+      "e4c5"
+    ],
+    "avoid": [
+      "g5h7"
+    ],
+    "note": "18.Se6! Figuren-/Stellungsopfer sprengt die Koenigsstellung"
+  },
+  {
+    "id": "SC04",
+    "cat": "Sacrifices",
+    "src": "v0.5.1 G11 M28",
+    "fen": "2r3k1/p3pp2/1p3bp1/8/1Qb2B2/6Pp/P3nP1P/3R1K2 w - - 2 28",
+    "best": [
+      "d1d8"
+    ],
+    "top2": [
+      "d1d8",
+      "f4e3"
+    ],
+    "avoid": [
+      "b4c4"
+    ],
+    "note": "28.Td8+! Txd8 29.Dxc4 rettet die Fesselung taktisch"
+  },
+  {
+    "id": "SC05",
+    "cat": "Sacrifices",
+    "src": "v0.5.0 G13 M32",
+    "fen": "3q2r1/1p3ppk/4p2p/p2pP1P1/2rNbP1Q/P1P4R/1P3RP1/6K1 w - a6 0 32",
+    "best": [
+      "d4b5",
+      "g5h6"
+    ],
+    "top2": [
+      "d4b5",
+      "g5h6",
+      "g1h2"
+    ],
+    "avoid": [
+      "b2b3"
+    ],
+    "note": "32.Sb5! ignoriert Bauern und springt nach d6 ein"
+  },
+  {
+    "id": "SC06",
+    "cat": "Sacrifices",
+    "src": "v0.5.1 G4 M26",
+    "fen": "5rk1/pR3p1p/3p2p1/Nr2b3/1B2B3/8/P4PPP/5K2 b - - 1 26",
+    "best": [
+      "b5b4"
+    ],
+    "top2": [
+      "b5b4",
+      "a7a6"
+    ],
+    "avoid": [
+      "f8b8"
+    ],
+    "note": "26...Txb4! 27.Txb4 Lc3 gewinnt die Figur zurueck"
+  },
+  {
+    "id": "SC07",
+    "cat": "Sacrifices",
+    "src": "v0.5.1 G14 M30",
+    "fen": "4r3/2p2ppk/7p/1PP2q2/1PQ5/7P/6P1/R3rRK1 b - - 3 30",
+    "best": [
+      "e1a1"
+    ],
+    "top2": [
+      "e1a1",
+      "e1f1"
+    ],
+    "avoid": [
+      "f5e4"
+    ],
+    "note": "30...Txa1! Abwicklung sichert klaren Vorteil"
+  },
+  {
+    "id": "SC08",
+    "cat": "Sacrifices",
+    "src": "Classic Greek Gift",
+    "fen": "r1bq1rk1/pppn1ppp/4p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 3 7",
+    "best": [
+      "d3h7"
+    ],
+    "top2": [
+      "d3h7",
+      "e1g1"
+    ],
+    "avoid": [
+      "a2a3"
+    ],
+    "note": "Klassisches Laeuferopfer 7.Lxh7+! Kxh7 8.Sg5+"
+  },
+  {
+    "id": "SC09",
+    "cat": "Sacrifices",
+    "src": "Central Break",
+    "fen": "r1b2rk1/ppq1bppp/2n1pn2/2pp4/3P4/2NBPN2/PPQ1BPPP/R1B2RK1 w - - 6 9",
+    "best": [
+      "d4c5"
+    ],
+    "top2": [
+      "d4c5",
+      "a2a3",
+      "b2b3"
+    ],
+    "avoid": [
+      "f3g5"
+    ],
+    "note": "Saubere Zentrumsabwicklung ohne Scheinopfer Sg5?"
+  },
+  {
+    "id": "SC10",
+    "cat": "Sacrifices",
+    "src": "Tactical Bishop Shot",
+    "fen": "2kr3r/pppq1ppp/2np1n2/2b1p1B1/2B1P3/2NP1Q2/PPP2PPP/R3K2R w KQ - 4 9",
+    "best": [
+      "g5f6"
+    ],
+    "top2": [
+      "g5f6",
+      "c3d5"
+    ],
+    "avoid": [
+      "c4b5"
+    ],
+    "note": "9.Lxf6! zerstoert die Koenigsstruktur und gewinnt d5"
+  }
+]
